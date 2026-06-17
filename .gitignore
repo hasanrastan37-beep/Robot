@@ -1,0 +1,8 @@
+core/game_engine
+ui/ui
+server/server
+*.class
+bot.conf
+__pycache__/
+*.pyc
+.env
